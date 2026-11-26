@@ -1,0 +1,67 @@
+body {
+    background-color: #F8DDE5;
+    color: #A3B18A;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+.menu a {
+    color: #A3B18A;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: underline;
+    margin: 0 10px;
+}
+
+.menu a:hover {
+    color: #71845E;
+}
+
+.banner {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-fit: position: center;
+    display: block;
+}
+.container {
+    width: 90%;
+    margin: 20px auto;
+    text-align: center;
+}
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: white;
+}
+
+p {
+    color: #A3B18A;
+    font-size: 18px;
+    width: 80%;
+    margin:15px auto;
+}
+
+a {
+    color: #A3B18A;
+    font-size: 18px;
+}
+.justify-text {
+    text-align: justify;
+}
